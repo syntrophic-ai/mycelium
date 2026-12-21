@@ -9,6 +9,8 @@ provenance:
 
 **Status:** ratified (owner, 2026-08-21)
 
+> **Editorial Provenance Note (2026-12-21):** The 2026-08-21 ruling below is preserved intact as a historical record (including its reference in §Why to an earlier five-capital list). Subsequent constitutional alignment in [`decisions/0007-central-nucleus-alignment.md`](0007-central-nucleus-alignment.md) and [`ONTOLOGY.md`](../ONTOLOGY.md) reconciles `mycelium`'s capital projection upstream onto the canonical **Six-Capital Vector** (`SYN-025`) in [`syntrophic-ai/syntrophic`](https://github.com/syntrophic-ai/syntrophic).
+
 ## Decision
 
 The entire body of work must benefit from **ontological simplicity**.

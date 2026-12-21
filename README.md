@@ -3,7 +3,7 @@ provenance:
   source: aligned with syntrophic-ai/syntrophic constitutional nucleus (decisions/0007, 0008)
   claim-status: proposal
   operational-status: specified
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-21
 -->
 
 # mycelium
@@ -17,7 +17,8 @@ participant transforms what reaches it and offers onward what enables another
 (`SYN-006`).
 
 Within the Syntrophic constellation anchored upstream by
-[`syntrophic-ai/syntrophic`](https://github.com/syntrophic-ai/syntrophic)
+[`syntrophic-ai/syntrophic`](https://github.com/syntrophic-ai/syntrophic) and
+the flagship [**Syntrophic Nucleus Whitepaper**](https://github.com/syntrophic-ai/syntrophic/blob/main/papers/syntrophic-nucleus-whitepaper.md)
 (`decisions/0007`), **`mycelium` holds one irreducible commitment**: specifying
 the transport-agnostic inter-organisational language, non-obligational protocol
 boundaries, and verifier-relative continuation proof model (`SYN-020`..`SYN-027`).
