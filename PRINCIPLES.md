@@ -1,8 +1,9 @@
 <!--
 provenance:
-  source: owner, verbatim intent, ratified 2026-08-21 (decisions/0001)
+  source: owner, verbatim intent, ratified 2026-08-21 (decisions/0001); aligned upstream with syntrophic-ai/syntrophic (decisions/0007)
   claim-status: proposal
-  last-reviewed: 2026-08-21
+  operational-status: specified
+  last-reviewed: 2026-12-20
 -->
 
 # First principles

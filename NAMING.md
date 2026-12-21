@@ -5,8 +5,10 @@ provenance:
       path: NAMING.md
       sha: 00a75d66d4a33578890237b6ce588031bc8853f7
       note: law and analogy limits carried; two-level brand section deleted (decisions/0001, 0004)
+  aligned-with: syntrophic-ai/syntrophic VOCABULARY.md (decisions/0007)
   claim-status: proposal
-  last-reviewed: 2026-08-21
+  operational-status: specified
+  last-reviewed: 2026-12-20
 -->
 
 # Naming
@@ -16,11 +18,17 @@ provenance:
 **syntrophic ≠ syntropic.** Feeding-together, versus increasing-organisation.
 Different words, different meanings, no exceptions.
 
-This is not pedantry about spelling. The whole normative move rests on
-*syntrophy* — the microbiological cross-feeding relation — being extended into
-an ethic (`PRINCIPLES.md` §4). *Syntropy* is a contested claim about physics
-that we deliberately do not lean on. Collapsing them borrows a scientific
-authority we have explicitly disclaimed.
+This is not pedantry about spelling. Across the Syntrophic constellation,
+**`syntrophic`** is the sole canonical ecosystem adjective — rooted in
+*syntrophy*, the microbiological cross-feeding relation extended by human
+choice into an organisational design pattern (`PRINCIPLES.md` §4; `SYN-006`).
+Where the upstream constitutional root (`syntrophic-ai/syntrophic`,
+`01-NUCLEUS.md`) pairs temporal pull (*syntropy*, grounded in anticipatory
+control and responsibility while marking Fantappiè's physical retrocausality
+`contested`) with relational cross-feeding (*syntrophy*), the two words still
+name distinct axes and are never interchangeable (`syntrophic` is reserved for
+ecosystem systems; `syntropic` appears only when citing Ernst Götsch's
+*syntropic agroforestry* or historical wave-physics literature).
 
 Practical consequences:
 
@@ -51,18 +59,23 @@ that derivation `speculation`.
 If a sentence would collapse when the metaphor is removed, the sentence is
 carrying the metaphor as evidence. Rewrite it.
 
-## Names in the archived estate
+## Disambiguating names across the constellation
 
-The archived repositories reuse names for different things. When citing them,
-disambiguate on first use:
+Repositories across the active constellation and archived estate must be
+distinguished clearly on first use (`decisions/0007`):
 
-- **Syntrophic OS** named both an office node (a Paperclip tracking fork, now
-  dropped — decisions/0004) and, earlier, a business-development cascade engine
-  (`syntrophic-os-legacy`).
-- **Syntrophic AI** names both the organisation (syntrophic.ai) and, earlier,
-  an inference platform plus DAO (`Syntrophic-AI`), which is a non-commitment.
-
-Neither legacy meaning is wrong; they are simply other things.
+- **`syntrophic` (`syntrophic-ai/syntrophic`)** names the central constitutional
+  literature, shared grammar (`SYN-001`..`SYN-028`), intersection seams, and
+  `ECOSYSTEM.yaml` registry.
+- **`mycelium` (`syntrophic-ai/mycelium`)** names this inter-organisational
+  protocol topology and continuation specification.
+- **`Syntrophic AI` (`syntrophic-ai/Syntrophic-AI` / syntrophic.ai)** names the
+  biomimetic system-dynamics AI services (`in-trial` closed beta) and public
+  knowledge interface — distinct from the archived DAO/platform concept retired
+  in `decisions/0001`.
+- **`Syntrophic OS`** is a retired historical name that previously referred to
+  an office-node fork (`syntrophic-os`, dropped in `decisions/0004`) and an
+  earlier four-layer cascade specification (`syntrophic-os-legacy`).
 
 ## Conventions
 
