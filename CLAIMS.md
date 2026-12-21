@@ -5,8 +5,10 @@ provenance:
       path: CLAIMS.md
       sha: 00a75d66d4a33578890237b6ce588031bc8853f7
       note: taxonomies and rules carried near-verbatim; estate-status table rewritten for this repository
+  aligned-with: syntrophic-ai/syntrophic 04-REALITY-LAW.md & ECOSYSTEM.yaml (decisions/0007)
   claim-status: proposal
-  last-reviewed: 2026-08-21
+  operational-status: specified
+  last-reviewed: 2026-12-20
 -->
 
 # Claims
@@ -84,19 +86,20 @@ In practice, rewrite an aspiration as one of these:
   a commitment you can fail.
 - **Nothing.** Most aspirations are better deleted than qualified.
 
-### Where this repository stands, 2026-08-21
+### Where this repository stands, 2026-12-20
 
-Every row below is a checkable statement about the present. Rows change in the
-commits that change the facts.
+Every row below is a checkable statement about `mycelium` today. Ecosystem-wide
+operational statuses across sibling repositories live in
+`syntrophic-ai/syntrophic/ECOSYSTEM.yaml` (`decisions/0007`).
 
 | Thing | Status |
 |---|---|
-| First principles, ontology, claim discipline, naming law | `specified` — ratified by the owner, unreviewed by anyone else. The gate on main is `./check.sh` |
-| Federation spec (contract, provenance, handshake, discovery, vectors) | `specified`, **parked** — five documents at v0.2, frozen on branch `realisation-v0-parked` @ `3a4141e` (decisions/0005) |
-| Ontology JSON schemas | `specified`, **parked** — 6 of 12 written, frozen on the same branch; the conformance runner printed PASS there at park time. A fact about the branch SHA, not a gate on main |
-| Cross-organisation signed receipt | **Does not exist.** None has ever been issued between real organisations. The parked skeleton's receipts were two local processes with throwaway keys |
-| The skeleton loop | `implemented-interface`, **parked** — at park time its run script exited 0 on the branch: a third process verified the two-link chain and all ten tamper rows failed for their own reason. That demonstrated chained node conformance, nothing more |
-| Legal entity, DAO, token, inference product | **None exists, and none is planned.** See decisions/0001 non-commitments |
+| Protocol principles, ontology, claim discipline, naming law | `specified` — aligned upstream with `syntrophic-ai/syntrophic` (`decisions/0007`, `0008`). The gate on main is `./check.sh` |
+| Federation spec (contract, provenance, handshake, discovery, vectors) | `specified`, **parked** — five documents at v0.2, frozen on private archive branch `realisation-v0-parked` @ `3a4141e` (`decisions/0005`, `0006`) |
+| Ontology JSON schemas | `specified`, **parked** — 6 of 12 written, frozen on the same archive branch; the conformance runner printed PASS there at park time (`3a4141e`) |
+| Cross-organisation signed receipt | **Not yet issued in live operation.** None has been exchanged between independent real organisations. The parked skeleton's receipts were two local processes with throwaway keys |
+| The skeleton loop | `implemented-interface`, **parked** — at park time its run script exited 0 on `3a4141e`: a third process verified the two-link chain and all 10/10 tamper rows failed for their own reasons (chained node conformance) |
+| Protocol-level DAO, token, obligational state, or inference runtime | **Out of scope for `mycelium` (`decisions/0001`, `0007`).** `mycelium` remains strictly non-obligational; sibling domain pillars (`Syntrophic-AI` closed beta `in-trial`, plus `syntrophic-legal`, `syntrophic-finance`, `syntrophic-development`, and `Syntrophic-Futures`) operate under their own charters in `syntrophic-ai/syntrophic` |
 
 ## Two claims we have to be explicit about
 

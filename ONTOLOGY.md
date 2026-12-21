@@ -9,8 +9,10 @@ provenance:
       note: ontological commitments carried up from the parked schema
         descriptions into prose, so the language no longer depends on the
         mechanism that first recorded it
+  aligned-with: syntrophic-ai/syntrophic 02-GRAMMAR.md (decisions/0007, 0008)
   claim-status: proposal
-  last-reviewed: 2026-08-21
+  operational-status: specified
+  last-reviewed: 2026-12-20
 -->
 
 # Ontology
@@ -76,11 +78,12 @@ a quantity and a date. Conflating the two is how a language term quietly
 becomes a transaction format — the standing/crossing confusion again, and the
 trap the parked collaboration-vectors work documented.
 
-## Five capitals
+## Six capitals
 
-The dimensions a flow can affect: **ecological**, **social**, **cultural**,
-**financial**, **infrastructural**. Two commitments are part of the language
-itself, not of any implementation:
+The dimensions a flow can affect (`SYN-025`, reconciled across the Syntrophic
+ecosystem in `decisions/0007`): **ecological**, **social**, **human**,
+**cultural & intellectual**, **infrastructural**, and **financial**. Two
+commitments are part of the language itself, not of any implementation:
 
 - **Never aggregated.** The capitals are read as a vector, never collapsed to
   a single score. No aggregate figure across capitals means anything.
@@ -88,18 +91,16 @@ itself, not of any implementation:
   recorded as 0 — absent and neutral are different claims, and conflating
   them is the commonest way a capital statement misleads.
 
-**Known divergence:** the archived four-layer spec's Zone certification used a
-*six*-capital set (natural, social, human, manufactured, financial,
-intellectual). These are not the same list and must not be silently merged
-(`GLOSSARY.md`).
-
 ## Continuation as proof
 
 A transformation yields a **receipt**: a statement, attributable to its maker,
 that an interaction occurred. A receipt is corroborated by being carried
 onward — downstream work citing it as something its own work depended on.
 Circulation, not authority, is what makes proof undeniable (`PRINCIPLES.md`
-§5; ratified in `decisions/0002`).
+§5; ratified in `decisions/0002`), and corroboration is **verifier-relative**
+(`decisions/0008`; `SYN-027`): each verifier evaluates whether downstream
+citations traverse issuers along trust paths recognised by that verifier,
+without any central directory or global truth score.
 
 This is a concept, not a mechanism: how receipts are signed, canonicalised,
 and chained is realisation, and lives in the parked v0. Two limits are part of
@@ -109,8 +110,8 @@ quantity of value created (`CLAIMS.md`).
 
 ## Boundaries
 
-What crosses between organisations has one of three natures, and the nature
-decides what software can honestly do about it:
+What crosses between organisations has one of three natures (`SYN-024`), and
+the nature decides what software can honestly do about it:
 
 - **Informational** — the thing that crosses is bytes. Software can carry the
   whole of it.
@@ -118,5 +119,7 @@ decides what software can honestly do about it:
   an attributable claim was made that it moved, and nothing more. This is a
   hard ceiling, not a current limitation.
 - **Obligational** — what crosses is a change in what two parties owe each
-  other. It needs state that belongs to both parties, which this architecture
-  deliberately has nowhere to put.
+  other. It needs state that belongs to both parties, which `mycelium`'s
+  non-obligational continuation layer deliberately refuses to hold; where
+  participants require enforceable joint duties, trusts, or fiduciary ledgers,
+  those cross into dedicated legal and financial substrates (`decisions/0007`).

@@ -11,7 +11,8 @@ provenance:
     the parked realisation with the spec that needs it; a term earns a place
     here by belonging to the language, not to a mechanism.
   claim-status: proposal
-  last-reviewed: 2026-08-21
+  operational-status: specified
+  last-reviewed: 2026-12-20
 -->
 
 # Glossary
@@ -30,10 +31,13 @@ use extends this **normatively**: participants transform what reaches them and
 return nourishment to the relationship, so the surrounding system gains capacity
 to continue (`PRINCIPLES.md` §4).
 
-**Syntropic** — pertaining to syntropy: increasing organisation or convergence.
-A historically contested term; Fantappiè used it for his reading of advanced
-solutions to wave equations. It is *not* an accepted physical law governing life
-or society.
+**Syntropic** — pertaining to syntropy: convergent temporal orientation or
+turning-together. Fantappiè coined it in 1941 for advanced wave solutions
+(`contested` as physical retrocausality); in `syntrophic-ai/syntrophic`
+(`01-NUCLEUS.md`, `SYN-005`), temporal pull is grounded strictly in
+`established` anticipatory control and human responsibility rather than
+retrocausal physics, while `syntropic` as an adjective is restricted to Ernst
+Götsch's *syntropic agroforestry* and historical wave citations.
 
 **These are different words and must never be conflated, corrected into one
 another, or treated as stylistic variants.** A spellchecker "fixing" syntrophic
@@ -71,13 +75,11 @@ moves through, in order, returning to receive. A book term. **Offer** names a
 position in the recurrence, not a commercial offer carrying a quantity and a
 date (`ONTOLOGY.md`).
 
-**Capitals** — the five value dimensions a flow can affect: ecological,
-social, cultural, financial, infrastructural. Read as a vector, **never
-aggregated to a single score**; a capital that was not assessed is **omitted,
-never recorded as 0** — absent and neutral are different claims. **Known
-divergence:** the four-layer spec's Zone certification used a *six*-capital
-set (natural, social, human, manufactured, financial, intellectual). These are
-not the same list and must not be silently merged.
+**Capitals** — the reconciled Six-Capital Vector (`SYN-025`, `decisions/0007`)
+naming the dimensions a flow can affect: **ecological**, **social**, **human**,
+**cultural & intellectual**, **infrastructural**, and **financial**. Read as a
+vector, **never aggregated to a single score**; a capital that was not assessed
+is **omitted, never recorded as 0** — absent and neutral are different claims.
 
 ## Continuation
 
@@ -97,6 +99,13 @@ work cites it as something its own work depended on. Citing commits the citer
 to possession, prior verification, and dependence — not to agreement with the
 prior's content. Circulation, not authority, makes proof undeniable
 (`PRINCIPLES.md` §5).
+
+**Verifier-relative corroboration** — the rule (`decisions/0008`, `SYN-027`)
+that continuation corroborates a receipt relative to a specific verifier's
+recognised trust paths rather than producing a global scalar truth or
+reputation score. A cryptographically intact chain whose citers lie outside a
+verifier's recognised paths is `valid-untrusted-path`, neither global proof nor
+evidence of fraud.
 
 **Frontier** — the uncorroborated tip of a chain. Every chain has one; that a
 receipt is on the frontier is not evidence against it. Silence is not dispute;

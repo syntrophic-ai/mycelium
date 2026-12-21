@@ -1,107 +1,67 @@
+<!--
+provenance:
+  source: aligned with syntrophic-ai/syntrophic constitutional nucleus (decisions/0007, 0008)
+  claim-status: proposal
+  operational-status: specified
+  last-reviewed: 2026-12-20
+-->
+
 # mycelium
 
-The world allows for significantly more forms of organisation than we are able
-to imagine; we are limited by an imagination that only recognises what it has
-already seen. This project stems from one question: **how do we design systems
-that generate order and organisation at scale?** Nature has long been solving
-this problem — the task is translating her patterns into code. The referential
-pattern is **syntrophy**: each part transforms what it receives and returns
-something that leaves the whole system with greater capacity to continue.
+The world allows for far richer forms of organisation than inherited
+institutions have yet built (`SYN-002`). This specification stems from one
+question: **how do sovereign participants coordinate across boundaries so that
+each interaction leaves the wider system with greater capacity to continue?**
+Nature solves this through **syntrophy** — metabolic cross-feeding in which one
+participant transforms what reaches it and offers onward what enables another
+(`SYN-006`).
 
-## What this repository is
+Within the Syntrophic constellation anchored upstream by
+[`syntrophic-ai/syntrophic`](https://github.com/syntrophic-ai/syntrophic)
+(`decisions/0007`), **`mycelium` holds one irreducible commitment**: specifying
+the transport-agnostic inter-organisational language, non-obligational protocol
+boundaries, and verifier-relative continuation proof model (`SYN-020`..`SYN-027`).
 
-The foundation of a shared language for organisation patterned on syntrophy.
-It is principles-first: `PRINCIPLES.md` holds the compass and is canonical;
-`ONTOLOGY.md` states the language that grows from it — five kinds of entity,
-four relationship shapes, the receive→transform→offer→connect cycle, five
-capitals, and continuation as the concept of proof. `CLAIMS.md` and
-`NAMING.md` are the law governing how any of it may be spoken about.
+## Architecture of This Repository
 
-This is a language, not a platform, and there is no software here to run.
-Realisation is deferred until a real application supplies precise objectives
-and transient constraints; until then the foundation is the work
-(`decisions/0005`).
+`mycelium` is deliberately a **prose protocol specification** (`operational-status: specified`), kept free of premature substrate lock-in until two or more live organisations supply concrete operational traffic (`decisions/0005`):
 
-## Layers
+1. **`PRINCIPLES.md`** — the protocol compass: syntrophic cross-feeding and proof through downstream circulation rather than central gatekeepers.
+2. **`ONTOLOGY.md`** — the shared inter-organisational grammar: five entity kinds, four standing relationship shapes (kept distinct from point-in-time crossings), the `Receive → Transform → Offer → Connect` cycle, the reconciled Six-Capital Vector (`SYN-025`), verifier-relative continuation (`SYN-027`), and three boundary natures (`SYN-024`).
+3. **Epistemic & Naming Law (`CLAIMS.md`, `NAMING.md`, `GLOSSARY.md`)** — dual-axis claim and operational status discipline, bounded topology analogies, and strict terminology hygiene (`syntrophic ≠ syntropic`).
+4. **Decision Trail (`decisions/0001`–`0008`)** — public Architecture Decision Records tracing every structural ruling, from proof-by-continuation (`0002`) and ontological simplicity (`0005`) to central nucleus alignment (`0007`) and verifier-relative corroboration (`0008`).
 
-1. **`PRINCIPLES.md`** — why. Canonical; everything cites it.
-2. **`ONTOLOGY.md`** — what: the shared language. Canonical after PRINCIPLES.
-3. **The law** — `CLAIMS.md`, `NAMING.md`, `GLOSSARY.md`: how we say what we
-   know, and what a name may not imply.
-4. **Realisation** — parked, and held privately. A v0 mechanism (federation
-   spec, wire schemas, demonstration skeleton) was built, then parked to keep
-   main foundation-only (`decisions/0005`, `decisions/0006`). When a real
-   application arrives it resumes as reference material, not obligation.
+## Engineering Status & Scope
 
-## Limitations
+Every status statement in this repository follows `CLAIMS.md` (`operational-status: specified` on `main`):
 
-Read this section before anything else here persuades you. `CLAIMS.md` binds
-every file in this repository to a single rule — **we make no aspirational
-claims** — and these are the facts that rule protects:
-
-- **Nothing federates.** No receipt between real organisations has ever been
-  issued. Every sentence about federation in these documents is design
-  language for something that has not happened.
-- **Nothing has been measured, because nothing has run.** There are no
-  deployments, no users, no outcomes, and therefore no evidence beyond the
-  internal coherence of the documents themselves.
-- **Single-owner ratification.** Every decision in `decisions/` was ratified
-  by one owner. Nothing here has been externally reviewed; the claim
-  discipline is self-imposed, not audited.
-- **Software cannot witness.** Where what crosses a boundary is physical,
-  software can record that an attributable claim was made — never witness the
-  event itself. This is a hard ceiling, not a current limitation
-  (`ONTOLOGY.md` §Boundaries).
-- **Obligational state has deliberately nowhere to live.** What two parties
-  owe each other needs state belonging to both; this architecture refuses to
-  hold it on either side (`ONTOLOGY.md` §Boundaries).
-- **Non-commitments** (`decisions/0001`): no DAO, no fixed 40/30/20/10 split,
-  no offshore vehicle, no inference product — and we refuse the multiplier
-  figure in any form (`CLAIMS.md`).
+- **Specification vs. Parked Reference Realisation:** `main` carries the canonical prose language and law. A v0.2 reference mechanism (five federation wire specs, JSON Schema 2020-12 conformance suite across 6 schemas and 25 examples, and a 2-node local continuation loop passing 10/10 tamper-detection rows at commit `3a4141e`) was verified green on 2026-08-21 and archived privately as reference (`decisions/0005`, `decisions/0006`). No cross-organisation receipt has yet been issued in live production between independent organisations.
+- **Verifier-Relative Proof (`decisions/0002`, `decisions/0008`):** Receipts chain by payload digest (`SHA-256(JCS(payload))`) and detached signatures. Corroboration is evaluated relative to a verifier's recognised trust paths rather than a global score or central registry, and chain topology is never a computable value figure (`CLAIMS.md` strictly forbids any `2.8x` multiplier).
+- **Physical Witness Ceiling (`ONTOLOGY.md` §Boundaries):** Across material boundaries, software records attributable witness claims that a physical movement occurred — never direct physical truth itself.
+- **Clean Non-Obligational Seam (`decisions/0007`):** `mycelium` deliberately holds no bilateral legal or financial obligation state, no protocol token, and no DAO. Where participants require enforceable stewardship trusts, fiduciary or fractional ledgers, regenerative settlement engines, or biomimetic AI services (such as `Syntrophic AI`, currently `in-trial` in closed beta), those capabilities live in dedicated sibling pillars registered in [`syntrophic-ai/syntrophic/ECOSYSTEM.yaml`](https://github.com/syntrophic-ai/syntrophic/blob/main/ECOSYSTEM.yaml).
 
 ## Layout
 
-| Path | What it is |
+| Path | Role |
 |---|---|
-| `PRINCIPLES.md` | The first principles. Canonical |
-| `ONTOLOGY.md` | The shared language: entities, relationships, the cycle, capitals, continuation |
-| `CLAIMS.md` | How we say what we know; claim and operational taxonomies |
-| `NAMING.md` | Naming law: syntrophic ≠ syntropic, and what a name may not imply |
-| `GLOSSARY.md` | The language's terms, then the claim discipline |
-| `decisions/` | Ratified decisions with their reasoning |
-| `sources/` | Load-bearing source material and provenance notes |
-| `check.sh` | The prose gate |
+| `PRINCIPLES.md` | First principles for inter-organisational syntrophic coordination |
+| `ONTOLOGY.md` | Shared grammar: entities, standing relations, RTOC cycle, six capitals, continuation, boundaries |
+| `CLAIMS.md` | Dual-axis claim & operational status law and repository status table |
+| `NAMING.md` | Naming law (`syntrophic ≠ syntropic`), bounded analogies, and constellation disambiguation |
+| `GLOSSARY.md` | Concise definitions of grammar, continuation, and claim-discipline terms |
+| `decisions/` | Numbered Architecture Decision Records (`0001`–`0008`) |
+| `sources/` | Landed historical source material preserved for provenance audit |
+| `check.sh` | Automated lexical verification gate |
 | `LICENSE` | CC BY-SA 4.0 |
 
-## Gates
+## Verification Gate
 
-Nothing here self-reports. The gate on main is prose discipline:
+Run `./check.sh` from the repository root (exits `0` across all three lexical arms):
 
-- **Prose** — `./check.sh` exits 0: greps for syntropic/syntrophic misuse, for
-  aspirational-claim patterns, and for the forbidden multiplier figure.
+- **Arm 1:** Enforces `NAMING.md` (`syntrophic ≠ syntropic`).
+- **Arm 2:** Prohibits aggregate network value figures and forbids any `2.8x` multiplier claim.
+- **Arm 3:** Rejects indicative present-tense federation claims ahead of live inter-organisational deployment.
 
-The parked realisation carries its own gates, and they were green at park time
-(2026-08-21): the schema conformance runner printed PASS and the skeleton loop
-exited 0 with all ten tamper rows failing for their own reasons. That is a
-fact about the parked branch, recorded in `decisions/0005` — not a gate on
-main.
+## Licence & Private Working Notes
 
-## Licence
-
-Prose and specification in this repository are licensed under
-[CC BY-SA 4.0](LICENSE). If code returns when realisation resumes, it may
-carry its own licence (`decisions/0006`).
-
-## Internal notes
-
-`internal/` is gitignored: private working notes about future development
-never enter the repository (`decisions/0006`).
-
-## History
-
-This is a restart. The previous estate (11 repositories, established
-2026-08-07) is archived read-only under the same organisation;
-`decisions/0001` records what was kept, what was dropped, and why. On
-2026-08-21 the v0 realisation built during the restart was parked to keep
-main foundation-only (`decisions/0005`), and the publication terms — including
-why the public history is a single commit — were ruled in `decisions/0006`.
+Prose and specifications in this repository are published under [CC BY-SA 4.0](LICENSE). Future code realisations may carry software-specific licences (`decisions/0006`). Unratified working drafts remain in gitignored `internal/` directories (`decisions/0006`).
